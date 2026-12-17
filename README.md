@@ -27,9 +27,8 @@ const rajkishore = {
     location: "India 🇮🇳",
     languages: ["JavaScript", "Python", "Java", "C++"],
     frameworks: ["React", "Node.js", "Express", "Django"],
-    databases: ["MySQL", "MongoDB", "PostgreSQL"],
-    cloud: ["AWS", "Azure", "Firebase"],
-    currentlyLearning: ["Machine Learning", "DevOps", "System Design"],
+    databases: ["MySQL", "MongoDB", "MS SQL"],
+    currentlyLearning: ["Dotnet Full Stack", "System Design"],
     openToWork: true,
     funFact: "I debug with console.log() and I'm proud of it! 😄"
 };
